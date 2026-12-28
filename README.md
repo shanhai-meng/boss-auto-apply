@@ -7,7 +7,7 @@
 ## 一条命令安装或更新（macOS / Linux）
 
 ```bash
-bash <(curl -fsSL 'https://aka.doubaocdn.com/s/o4eAaI3k05' || curl -fsSL 'https://raw.githubusercontent.com/shanhai-meng/boss-auto-apply/main/bootstrap.sh' || curl -fsSL 'https://cdn.jsdelivr.net/gh/shanhai-meng/boss-auto-apply@main/bootstrap.sh')
+bash <(curl -fsSL 'https://aka.doubaocdn.com/s/EdKvMQygUd' || curl -fsSL 'https://raw.githubusercontent.com/shanhai-meng/boss-auto-apply/main/bootstrap.sh' || curl -fsSL 'https://cdn.jsdelivr.net/gh/shanhai-meng/boss-auto-apply@main/bootstrap.sh')
 ```
 
 安装完成后会自动打开 **BOSS自动投递浏览器**（独立的浏览器配置，不影响日常浏览器），并打开BOSS 职位页。首次使用在页面里登录一次即可，之后会记住登录状态。
