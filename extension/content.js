@@ -898,7 +898,7 @@
     }
 
     // ===================== 版本检测与 GitHub 更新 =====================
-    const CURRENT_VERSION = '6.1.0';
+    const CURRENT_VERSION = '6.2.0';
     const UPDATE_REPO = 'shanhai-meng/boss-auto-apply';
     const UPDATE_BRANCH = 'main';
     const UPDATE_SOURCES = [
